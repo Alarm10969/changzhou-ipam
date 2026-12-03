@@ -1,0 +1,3 @@
+3.15.0-v031-directory-lines
+Build target: Kylin ARM64 / Java 11
+Data schema: V001-V024 (V024 adds outlet directory dual lines and import previews)

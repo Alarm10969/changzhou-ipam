@@ -1,0 +1,53 @@
+# Build and runtime material (never commit credentials or live SQLite files)
+backend/out/
+backend/data/
+backend/integration-data-*/
+backend/*.db
+frontend/dist/
+release/
+!docs/release/
+deliverables/
+kylin-stage1-report-*.txt
+.idea/
+*.log
+
+# Local test databases and generated verification/release workspaces
+*.db
+.local-*/
+.manual-*/
+.package-verify-*/
+.probe-*/
+.release-*-preserved-*/
+outputs/
+
+# macOS filesystem metadata (not application or delivery content)
+.DS_Store
+._*
+
+# Operator configuration, imports, inventories and local backup media
+ipam.conf
+.env
+.env.*
+*.db-*
+*.sqlite*
+*.xls
+*.xlsx
+*.xlsm
+*.et
+*.csv
+*.tsv
+*.doc
+*.docx
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*.key
+*.pem
+*.p12
+*.pfx
+/backups/
+/data/
+/imports/
+/exports/
